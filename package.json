@@ -12,7 +12,7 @@
   "dependencies": {
     "@astrojs/tailwind": "^5.1.0",
     "@fancyapps/ui": "^5.0.36",
-    "astro": "^4.5.15",
+    "astro": "^7.4.7",
     "astro-navbar": "^2.3.2",
     "sharp": "^0.33.3",
     "tailwindcss": "^3.4.3"
